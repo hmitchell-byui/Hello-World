@@ -8,9 +8,10 @@ python
 
 # Useful Websites
 
+https://www.w3schools.com/python/
 
 
-*This is the example code used for other projects*
+<!-- *This is the example code used for other projects*
 
 # Overview
 
@@ -34,4 +35,4 @@ python
 
 {Make a list of websites that you found helpful in this project}
 * [Web Site Name](http://url.link.goes.here)
-* [Web Site Name](http://url.link.goes.here)
+* [Web Site Name](http://url.link.goes.here) -->
